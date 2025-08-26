@@ -1,0 +1,701 @@
+2025-06-03 10:06:08,190 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 10:06:08,190 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 10:14:41,040 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 10:14:41,042 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 10:14:41,085 - CHIKI - main - ERROR - Error during initialization: No module named 'watchdog'
+2025-06-03 10:21:15,985 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 10:21:15,986 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 10:21:15,998 - CHIKI - main - ERROR - Error during initialization: No module named 'watchdog'
+2025-06-03 10:27:25,926 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 10:27:25,926 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 10:31:46,328 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 10:31:46,330 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 10:32:08,393 - CHIKI - file_organizer - INFO - File organized: 0(2).PDF to Documents
+2025-06-03 10:32:08,397 - CHIKI - file_organizer - INFO - File organized: 0.pdf to Documents
+2025-06-03 10:32:08,404 - CHIKI - file_organizer - INFO - File organized: 0.pdf (1).pdf to Documents
+2025-06-03 10:32:08,410 - CHIKI - file_organizer - INFO - File organized: 0.pdf.pdf to Documents
+2025-06-03 10:32:08,418 - CHIKI - file_organizer - INFO - File organized: 0QHT5834FLLB8U6T3LRACY2H25.m3u8_in=30f0e56bfddbddc10a5e3f951bb6f474__c37aa7cd206d2bdbe9859a18c561b82a__1744567756__ni to Others
+2025-06-03 10:32:08,427 - CHIKI - file_organizer - INFO - File organized: 1 sweet.webp to Others
+2025-06-03 10:32:08,436 - CHIKI - file_organizer - INFO - File organized: 12f83e5c-2ec1-4660-884c-4e5a5ffeb17a.jpg to Images
+2025-06-03 10:32:08,446 - CHIKI - file_organizer - INFO - File organized: 1736514861603.jpg to Images
+2025-06-03 10:32:08,454 - CHIKI - file_organizer - INFO - File organized: 2 sweet.jpeg to Images
+2025-06-03 10:32:08,461 - CHIKI - file_organizer - INFO - File organized: 2024-08-11 17_52_08.052467_manverdhan.sharma2023@vitstudent.ac.in (1).pdf to Documents
+2025-06-03 10:32:08,468 - CHIKI - file_organizer - INFO - File organized: 2024-08-11 17_52_08.052467_manverdhan.sharma2023@vitstudent.ac.in.pdf to Documents
+2025-06-03 10:32:08,475 - CHIKI - file_organizer - INFO - File organized: 21 sql questions.pdf to Documents
+2025-06-03 10:32:08,491 - CHIKI - file_organizer - INFO - File organized: 23.pdf to Documents
+2025-06-03 10:32:08,496 - CHIKI - file_organizer - INFO - File organized: 23BAI1294_DarshEXP10.pdf to Documents
+2025-06-03 10:32:08,502 - CHIKI - file_organizer - INFO - File organized: 23BAI1319 @.odt to Documents
+2025-06-03 10:32:08,506 - CHIKI - file_organizer - INFO - File organized: 23bai1319 ASSIGNMENT DaTABASE.docx to Documents
+2025-06-03 10:32:08,510 - CHIKI - file_organizer - INFO - File organized: 23BAI1319 cn exp 8.docx to Documents
+2025-06-03 10:32:08,515 - CHIKI - file_organizer - INFO - File organized: 23BAI1319 EXP10_CAO.docx to Documents
+2025-06-03 10:32:08,520 - CHIKI - file_organizer - INFO - File organized: 23BAI1319 exp8.docx to Documents
+2025-06-03 10:32:08,526 - CHIKI - file_organizer - INFO - File organized: 23BAI1319 MPMC WEEK 9.pdf.pdf to Documents
+2025-06-03 10:32:08,531 - CHIKI - file_organizer - INFO - File organized: 23BAI1319@cn.docx to Documents
+2025-06-03 10:32:08,537 - CHIKI - file_organizer - INFO - File organized: 23BAI1319_LA5.docx to Documents
+2025-06-03 10:32:08,547 - CHIKI - file_organizer - INFO - File organized: 23BAI1319_maths_Da.pdf to Documents
+2025-06-03 10:32:08,553 - CHIKI - file_organizer - INFO - File organized: 23BAI1319_pat3.pdf to Documents
+2025-06-03 10:32:08,556 - CHIKI - file_organizer - INFO - File organized: 23bps1157.docx to Documents
+2025-06-03 10:32:08,560 - CHIKI - file_organizer - INFO - File organized: 2413020028.jpg to Images
+2025-06-03 10:32:08,563 - CHIKI - file_organizer - INFO - File organized: 3 sweet.jpg to Images
+2025-06-03 10:32:08,566 - CHIKI - file_organizer - INFO - File organized: 4 sweet.jpeg to Images
+2025-06-03 10:32:08,570 - CHIKI - file_organizer - INFO - File organized: 5 sweet.jpeg to Images
+2025-06-03 10:32:08,576 - CHIKI - file_organizer - INFO - File organized: 5368cc7dfe96211719d25b9f187284e4aefa23415104efbe0d82d696337c25e1.pdf to Documents
+2025-06-03 10:32:08,591 - CHIKI - file_organizer - INFO - File organized: 5442c5_b028e624dd0242038f2883d5470119bc.docx to Documents
+2025-06-03 10:32:08,600 - CHIKI - file_organizer - INFO - File organized: 5442c5_b028e624dd0242038f2883d5470119bc.pdf to Documents
+2025-06-03 10:32:08,604 - CHIKI - file_organizer - INFO - File organized: 6567908-bholenath-hd-wallpaper-download.jpg to Images
+2025-06-03 10:32:08,607 - CHIKI - file_organizer - INFO - File organized: 8051_Assembly_Full_Questions_Solutions.pdf to Documents
+2025-06-03 10:32:08,610 - CHIKI - file_organizer - INFO - File organized: 8051_Assembly_Programming_Notes.pdf to Documents
+2025-06-03 10:32:08,615 - CHIKI - file_organizer - INFO - File organized: a black cat  make it look real as real as you can.png to Images
+2025-06-03 10:32:08,622 - CHIKI - file_organizer - INFO - File organized: A cinematic photo of a big screen featuring an anime character, with no man visible on the screen, optimized for mobile resolution and compatible with DaVinci Resolve.png to Images
+2025-06-03 10:32:08,626 - CHIKI - file_organizer - INFO - File organized: A cinematic photo of a big screen featuring an anime character, with no man visible on the screen.png to Images
+2025-06-03 10:32:08,630 - CHIKI - file_organizer - INFO - File organized: aadtesticles.txt to Documents
+2025-06-03 10:32:08,644 - CHIKI - file_organizer - INFO - File organized: AB_NYC_2019.csv to Spreadsheets
+2025-06-03 10:32:08,649 - CHIKI - file_organizer - INFO - File organized: adhr,Manverdhan.jpg to Images
+2025-06-03 10:32:08,653 - CHIKI - file_organizer - INFO - File organized: adhr,Manverdhan.pdf to Documents
+2025-06-03 10:32:08,661 - CHIKI - file_organizer - INFO - File organized: Advance Excel Course Notes Complete.pdf to Documents
+2025-06-03 10:32:08,668 - CHIKI - file_organizer - INFO - File organized: ai paaper.pdf to Documents
+2025-06-03 10:32:08,673 - CHIKI - file_organizer - INFO - File organized: ai pdf paper.pdf to Documents
+2025-06-03 10:32:08,676 - CHIKI - file_organizer - INFO - File organized: ai_generated_1748340749.png to Images
+2025-06-03 10:32:08,681 - CHIKI - file_organizer - INFO - File organized: ai_generated_1748342976.png to Images
+2025-06-03 10:32:14,778 - CHIKI - file_organizer - INFO - File organized: Anaconda3-2024.10-1-Windows-x86_64.exe to Executables
+2025-06-03 10:32:14,784 - CHIKI - file_organizer - INFO - File organized: Aot Fans Were So Wild  Anime- Solo leveling, Attack On Titan #sololeveling #sungjinwoo #sololevelingmemes #attackontitan #erenjaeger #animememe Which one are you fam of   AOT or Solo Levelling.mp4 to Videos
+2025-06-03 10:32:14,788 - CHIKI - file_organizer - INFO - File organized: apple_intelligence__e2hdg0mpzvki_xlarge.jpg to Images
+2025-06-03 10:32:14,807 - CHIKI - file_organizer - INFO - File organized: archive.zip to Archives
+2025-06-03 10:32:14,964 - CHIKI - file_organizer - INFO - File organized: Astro_Setups.zip to Archives
+2025-06-03 10:32:14,971 - CHIKI - file_organizer - INFO - File organized: awesomefollow-82797.mp3 to Audio
+2025-06-03 10:32:14,976 - CHIKI - file_organizer - INFO - File organized: Backup-codes-crimsoncutanime.txt to Documents
+2025-06-03 10:32:14,986 - CHIKI - file_organizer - INFO - File organized: Bad Boy - Tungevaag Raaban_128-(DJMaza).mp3 to Audio
+2025-06-03 10:32:14,996 - CHIKI - file_organizer - INFO - File organized: bad-boys-188041.mp3 to Audio
+2025-06-03 10:32:15,000 - CHIKI - file_organizer - INFO - File organized: badepapa.jpg.jpg to Images
+2025-06-03 10:32:15,004 - CHIKI - file_organizer - INFO - File organized: battery__2v7w6kmztvm2_xlarge.jpg to Images
+2025-06-03 10:32:15,009 - CHIKI - file_organizer - INFO - File organized: BCSE103E_2024-07-21_11-45-03.zip to Archives
+2025-06-03 10:32:15,015 - CHIKI - file_organizer - INFO - File organized: BCSE103E_2024-08-08_22-48-57.zip to Archives
+2025-06-03 10:32:15,019 - CHIKI - file_organizer - INFO - File organized: BCSE202L_DATA-STRUCTURES-AND-ALGORITHMS_TH_1.0_67_BCSE202L (1).pdf to Documents
+2025-06-03 10:32:15,025 - CHIKI - file_organizer - INFO - File organized: BCSE202L_DATA-STRUCTURES-AND-ALGORITHMS_TH_1.0_67_BCSE202L.pdf to Documents
+2025-06-03 10:32:15,029 - CHIKI - file_organizer - INFO - File organized: BCSE202P_DATA-STRUCTURES-AND-ALGORITHMS-LAB_LO_1.0_67_BCSE202P (1).pdf to Documents
+2025-06-03 10:32:15,034 - CHIKI - file_organizer - INFO - File organized: BCSE202P_DATA-STRUCTURES-AND-ALGORITHMS-LAB_LO_1.0_67_BCSE202P.pdf to Documents
+2025-06-03 10:32:15,039 - CHIKI - file_organizer - INFO - File organized: BCSE205L_COMPUTER-ARCHITECTURE-AND-ORGANIZATION_TH_1.0_67_BCSE205L (1).pdf to Documents
+2025-06-03 10:32:15,044 - CHIKI - file_organizer - INFO - File organized: BCSE205L_COMPUTER-ARCHITECTURE-AND-ORGANIZATION_TH_1.0_67_BCSE205L (2).pdf to Documents
+2025-06-03 10:32:15,050 - CHIKI - file_organizer - INFO - File organized: BCSE205L_COMPUTER-ARCHITECTURE-AND-ORGANIZATION_TH_1.0_67_BCSE205L.pdf to Documents
+2025-06-03 10:32:15,054 - CHIKI - file_organizer - INFO - File organized: BCSE302L_DATABASE-SYSTEMS_TH_1.0_67_BCSE302L (1).pdf to Documents
+2025-06-03 10:32:15,060 - CHIKI - file_organizer - INFO - File organized: BCSE302L_DATABASE-SYSTEMS_TH_1.0_67_BCSE302L.pdf to Documents
+2025-06-03 10:32:15,065 - CHIKI - file_organizer - INFO - File organized: BCSE303L_OPERATING-SYSTEMS_TH_1.0_67_BCSE303L (1).pdf to Documents
+2025-06-03 10:32:15,070 - CHIKI - file_organizer - INFO - File organized: BCSE303L_OPERATING-SYSTEMS_TH_1.0_67_BCSE303L (2).pdf to Documents
+2025-06-03 10:32:15,075 - CHIKI - file_organizer - INFO - File organized: BCSE303L_OPERATING-SYSTEMS_TH_1.0_67_BCSE303L.pdf to Documents
+2025-06-03 10:32:15,079 - CHIKI - file_organizer - INFO - File organized: BCSE303P_OPERATING-SYSTEMS-LAB_LO_1.0_67_BCSE303P (1).pdf to Documents
+2025-06-03 10:32:15,083 - CHIKI - file_organizer - INFO - File organized: BCSE303P_OPERATING-SYSTEMS-LAB_LO_1.0_67_BCSE303P.pdf to Documents
+2025-06-03 10:32:15,089 - CHIKI - file_organizer - INFO - File organized: BCSE304L_THEORY-OF-COMPUTATION_TH_1.0_67_BCSE304L (1).pdf to Documents
+2025-06-03 10:32:15,094 - CHIKI - file_organizer - INFO - File organized: BCSE304L_THEORY-OF-COMPUTATION_TH_1.0_67_BCSE304L.pdf to Documents
+2025-06-03 10:32:15,098 - CHIKI - file_organizer - INFO - File organized: BCSE306L_ARTIFICIAL-INTELLIGENCE_TH_1.0_67_BCSE306L (1).pdf to Documents
+2025-06-03 10:32:15,103 - CHIKI - file_organizer - INFO - File organized: BCSE306L_ARTIFICIAL-INTELLIGENCE_TH_1.0_67_BCSE306L.pdf to Documents
+2025-06-03 10:32:15,108 - CHIKI - file_organizer - INFO - File organized: BCSE308L_COMPUTER-NETWORKS_TH_11.0_67_BCSE308L.pdf to Documents
+2025-06-03 10:32:15,113 - CHIKI - file_organizer - INFO - File organized: BECE204L_MICROPROCESSORS-AND-MICROCONTROLLERS_TH_1.0_0_BECE204L.pdf to Documents
+2025-06-03 10:32:15,117 - CHIKI - file_organizer - INFO - File organized: BESP101L_SPANISH-I_TH_1.0_0_BESP101L (1).pdf to Documents
+2025-06-03 10:32:15,121 - CHIKI - file_organizer - INFO - File organized: BESP101L_SPANISH-I_TH_1.0_0_BESP101L.pdf to Documents
+2025-06-03 10:32:15,124 - CHIKI - file_organizer - INFO - File organized: BITCH-Jesse-djlunatique.com_.mp3 to Audio
+2025-06-03 10:32:15,128 - CHIKI - file_organizer - INFO - File organized: Black Modern Personal LinkedIn Banner.png to Images
+2025-06-03 10:32:15,133 - CHIKI - file_organizer - INFO - File organized: BMAT201L_COMPLEX-VARIABLES-AND-LINEAR-ALGEBRA_TH_1.0_65_BMAT201L (1).pdf to Documents
+2025-06-03 10:32:15,138 - CHIKI - file_organizer - INFO - File organized: BMAT201L_COMPLEX-VARIABLES-AND-LINEAR-ALGEBRA_TH_1.0_65_BMAT201L (2).pdf to Documents
+2025-06-03 10:32:15,143 - CHIKI - file_organizer - INFO - File organized: BMAT201L_COMPLEX-VARIABLES-AND-LINEAR-ALGEBRA_TH_1.0_65_BMAT201L.pdf to Documents
+2025-06-03 10:32:15,147 - CHIKI - file_organizer - INFO - File organized: BMAT205L_DISCRETE-MATHEMATICS-AND-GRAPH-THEORY_TH_1.0_67_BMAT205L.pdf to Documents
+2025-06-03 10:32:15,152 - CHIKI - file_organizer - INFO - File organized: Book1.twb to Others
+2025-06-03 10:32:15,155 - CHIKI - file_organizer - INFO - File organized: Book2.twb to Others
+2025-06-03 10:32:15,159 - CHIKI - file_organizer - INFO - File organized: camera__exi2qfijti0y_xlarge.jpg to Images
+2025-06-03 10:32:15,163 - CHIKI - file_organizer - INFO - File organized: can you give short summary but try to not skip the.pdf to Documents
+2025-06-03 10:32:15,169 - CHIKI - file_organizer - INFO - File organized: can you help me with the learning until now what a.pdf to Documents
+2025-06-03 10:32:15,175 - CHIKI - file_organizer - ERROR - Error organizing file C:\Users\Manverdhan Sharma\Downloads\CAO DA 1: [WinError 5] Access is denied: 'C:\\Users\\Manverdhan Sharma\\Downloads\\CAO DA 1'
+2025-06-03 10:32:15,178 - CHIKI - file_organizer - INFO - File organized: car-horn-goofy-warning-made-with-Voicemod.mp3 to Audio
+2025-06-03 10:32:15,185 - CHIKI - file_organizer - INFO - File organized: carol of the bells - lindsey stirling [edit audio].mp3 to Audio
+2025-06-03 10:32:15,194 - CHIKI - file_organizer - INFO - File organized: cat 1 cn.pdf to Documents
+2025-06-03 10:32:15,208 - CHIKI - file_organizer - INFO - File organized: cat 1 os.pdf to Documents
+2025-06-03 10:32:15,211 - CHIKI - file_organizer - INFO - File organized: catty1.jpg to Images
+2025-06-03 10:32:15,215 - CHIKI - file_organizer - INFO - File organized: Certainly.pdf to Documents
+2025-06-03 10:32:15,219 - CHIKI - file_organizer - INFO - File organized: Certificate -  Cyber 0 Day 3.0.pdf.pdf to Documents
+2025-06-03 10:32:15,224 - CHIKI - file_organizer - INFO - File organized: certificate cisco.pdf to Documents
+2025-06-03 10:32:15,226 - CHIKI - file_organizer - INFO - File organized: ChatBot.docx to Documents
+2025-06-03 10:32:15,230 - CHIKI - file_organizer - INFO - File organized: ChatBot.pdf to Documents
+2025-06-03 10:32:15,233 - CHIKI - file_organizer - INFO - File organized: chatbott.docx to Documents
+2025-06-03 10:32:15,237 - CHIKI - file_organizer - INFO - File organized: ChatGPT Image Apr 12, 2025, 11_31_02 PM.png to Images
+2025-06-03 10:32:15,249 - CHIKI - file_organizer - INFO - File organized: ChromeSetup.exe to Executables
+2025-06-03 10:32:15,254 - CHIKI - file_organizer - INFO - File organized: cinematic.jpeg.png to Images
+2025-06-03 10:32:15,257 - CHIKI - file_organizer - INFO - File organized: ciscoo.pkt to Others
+2025-06-03 10:32:15,261 - CHIKI - file_organizer - INFO - File organized: clash-of-clans-intro-made-with-Voicemod.mp3 to Audio
+2025-06-03 10:32:15,278 - CHIKI - file_organizer - INFO - File organized: CN CAT 2.pdf to Documents
+2025-06-03 10:32:15,301 - CHIKI - file_organizer - INFO - File organized: CN EXP 14 Manav.pdf to Documents
+2025-06-03 10:32:15,321 - CHIKI - file_organizer - INFO - File organized: CN EXP 14 SIB.pdf to Documents
+2025-06-03 10:32:15,344 - CHIKI - file_organizer - INFO - File organized: cn pat2.pdf to Documents
+2025-06-03 10:32:15,367 - CHIKI - file_organizer - INFO - File organized: CNF.pdf to Documents
+2025-06-03 10:32:15,387 - CHIKI - file_organizer - INFO - File organized: CODES.docx to Documents
+2025-06-03 10:32:15,395 - CHIKI - file_organizer - INFO - File organized: colors-enhanced.jpeg to Images
+2025-06-03 10:32:15,619 - CHIKI - file_organizer - INFO - File organized: Computer Networks Notes.pdf to Documents
+2025-06-03 10:32:15,649 - CHIKI - file_organizer - INFO - File organized: context free grammar .pdf to Documents
+2025-06-03 10:32:15,746 - CHIKI - file_organizer - INFO - File organized: Converting Axioms to First-Order Predicate Logic (.pdf to Documents
+2025-06-03 10:32:15,816 - CHIKI - file_organizer - INFO - File organized: COPINES TREND (Remix).mp3 to Audio
+2025-06-03 10:32:15,985 - CHIKI - file_organizer - INFO - File organized: cvlada3byansh.pdf to Documents
+2025-06-03 10:32:16,171 - CHIKI - file_organizer - INFO - File organized: Cyberpunk Gaming Trailer by Infraction [No Copyright Music] _ Just Evil.mp3 to Audio
+2025-06-03 10:32:16,195 - CHIKI - file_organizer - INFO - File organized: cyk algo.pdf to Documents
+2025-06-03 10:32:16,205 - CHIKI - file_organizer - INFO - File organized: cyk algorithm  TOC MOD-6.pdf to Documents
+2025-06-03 10:32:16,261 - CHIKI - file_organizer - INFO - File organized: cyk algorithm -problem TOC MOD-6.pdf to Documents
+2025-06-03 10:32:16,289 - CHIKI - file_organizer - INFO - File organized: DA2.pdf to Documents
+2025-06-03 10:32:16,441 - CHIKI - file_organizer - INFO - File organized: DA2_AI.pdf to Documents
+2025-06-03 10:32:16,641 - CHIKI - file_organizer - INFO - File organized: DA2_Vignesh R_D1+TD1+TDD1.pdf to Documents
+2025-06-03 10:32:16,772 - CHIKI - file_organizer - INFO - File organized: DA3 MATHS .pdf to Documents
+2025-06-03 10:32:17,695 - CHIKI - file_organizer - INFO - File organized: dark-fight-music-boss-142794.mp3 to Audio
+2025-06-03 10:32:27,411 - CHIKI - file_organizer - INFO - File organized: Dark.S01.480p.English.Ger.Moviesmod.zip to Archives
+2025-06-03 10:32:27,422 - CHIKI - file_organizer - INFO - File organized: Database DA1.pdf to Documents
+2025-06-03 10:32:27,431 - CHIKI - file_organizer - INFO - File organized: dbms cat 1,2 different paper.pdf to Documents
+2025-06-03 10:32:27,436 - CHIKI - file_organizer - INFO - File organized: dbms cat 1.pdf to Documents
+2025-06-03 10:32:27,455 - CHIKI - file_organizer - INFO - File organized: Dbms CAT 2.pdf to Documents
+2025-06-03 10:32:27,460 - CHIKI - file_organizer - INFO - File organized: dbms cat 3.pdf to Documents
+2025-06-03 10:32:27,470 - CHIKI - file_organizer - INFO - File organized: dbms fat paper another .pdf to Documents
+2025-06-03 10:32:27,479 - CHIKI - file_organizer - INFO - File organized: DBMS_LA-4_23BAI1319.docx to Documents
+2025-06-03 10:32:27,486 - CHIKI - file_organizer - INFO - File organized: deleted.htm to Others
+2025-06-03 10:32:27,489 - CHIKI - file_organizer - INFO - File organized: desktop.ini to Others
+2025-06-03 10:32:27,500 - CHIKI - file_organizer - INFO - File organized: Detection (zzy).exe to Executables
+2025-06-03 10:32:27,556 - CHIKI - file_organizer - INFO - File organized: Devil May Cry _ Official Trailer _ Netflix.mp4 to Videos
+2025-06-03 10:32:27,649 - CHIKI - file_organizer - INFO - File organized: Discrete Maths Notes.pdf to Documents
+2025-06-03 10:32:27,654 - CHIKI - file_organizer - INFO - File organized: DMGT-Tutorial Sheet - Module 4.pdf to Documents
+2025-06-03 10:32:27,659 - CHIKI - file_organizer - INFO - File organized: DMGT_Module1_Full.pdf to Documents
+2025-06-03 10:32:27,664 - CHIKI - file_organizer - INFO - File organized: DMGT_Module_6_Trees AARTHY B .pdf to Documents
+2025-06-03 10:32:27,670 - CHIKI - file_organizer - INFO - File organized: DMGT_Tutorial_sheet_1.pdf to Documents
+2025-06-03 10:32:27,675 - CHIKI - file_organizer - INFO - File organized: DMGT_Tutorial_sheet_2.pdf to Documents
+2025-06-03 10:32:27,679 - CHIKI - file_organizer - INFO - File organized: DMGT_Tutorial_sheet_3.pdf to Documents
+2025-06-03 10:32:27,684 - CHIKI - file_organizer - INFO - File organized: DMGT_Tutorial_sheet_4.pdf to Documents
+2025-06-03 10:32:27,689 - CHIKI - file_organizer - INFO - File organized: DMGT_Tutorial_sheet_5.pdf to Documents
+2025-06-03 10:32:27,693 - CHIKI - file_organizer - INFO - File organized: Doc1.pdf to Documents
+2025-06-03 10:32:27,696 - CHIKI - file_organizer - INFO - File organized: Doc3.pdf to Documents
+2025-06-03 10:32:27,699 - CHIKI - file_organizer - INFO - File organized: download.htm to Others
+2025-06-03 10:32:27,703 - CHIKI - file_organizer - INFO - File organized: download.jpeg to Images
+2025-06-03 10:32:27,707 - CHIKI - file_organizer - INFO - File organized: Downloads - Shortcut.lnk to Others
+2025-06-03 10:32:27,712 - CHIKI - file_organizer - INFO - File organized: dsa question.pdf to Documents
+2025-06-03 10:32:27,716 - CHIKI - file_organizer - INFO - File organized: E1_E2_AI_51344_ReCAT1.pdf to Documents
+2025-06-03 10:32:27,725 - CHIKI - file_organizer - INFO - File organized: elmasri.pdf to Documents
+2025-06-03 10:32:27,728 - CHIKI - file_organizer - INFO - File organized: environment__e3v3gj88dl6q_xlarge.jpg to Images
+2025-06-03 10:32:27,741 - CHIKI - file_organizer - INFO - File organized: Erased sad_love edit _ Dusk Till Dawn.mp4 to Videos
+2025-06-03 10:32:27,744 - CHIKI - file_organizer - INFO - File organized: exampple act.docx to Documents
+2025-06-03 10:32:27,750 - CHIKI - file_organizer - INFO - File organized: Exercise 2.zip to Archives
+2025-06-03 10:32:27,756 - CHIKI - file_organizer - INFO - File organized: exercises.pdf to Documents
+2025-06-03 10:32:27,760 - CHIKI - file_organizer - INFO - File organized: EXP 13 Manverdhan.pdf to Documents
+2025-06-03 10:32:27,764 - CHIKI - file_organizer - INFO - File organized: EXP 13_Manverdhan.pdf to Documents
+2025-06-03 10:32:27,768 - CHIKI - file_organizer - INFO - File organized: Exp10-BAI1319 CN.docx to Documents
+2025-06-03 10:32:27,773 - CHIKI - file_organizer - INFO - File organized: Exp10-BAI1319.docx to Documents
+2025-06-03 10:32:27,778 - CHIKI - file_organizer - INFO - File organized: Experiment 1 23BAI1319.docx to Documents
+2025-06-03 10:32:27,784 - CHIKI - file_organizer - INFO - File organized: EXPERIMENT 11_CN.docx to Documents
+2025-06-03 10:32:27,788 - CHIKI - file_organizer - INFO - File organized: EXPERIMENT 12_CN.docx to Documents
+2025-06-03 10:32:27,791 - CHIKI - file_organizer - INFO - File organized: Experiment2web.docx to Documents
+2025-06-03 10:32:27,795 - CHIKI - file_organizer - INFO - File organized: Experiment3web.docx to Documents
+2025-06-03 10:32:27,798 - CHIKI - file_organizer - INFO - File organized: Experiment5web.docx to Documents
+2025-06-03 10:32:27,802 - CHIKI - file_organizer - INFO - File organized: EXPERIMENT_6(23BAI1319).docx to Documents
+2025-06-03 10:32:27,805 - CHIKI - file_organizer - INFO - File organized: EXP_4 23BAI1319.docx to Documents
+2025-06-03 10:32:27,813 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_II_27-09-2024_Sentence_correction-6.pptx to Presentations
+2025-06-03 10:32:27,826 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_03-09-2024_PROFIT_AND_LOSS-1.pptx to Presentations
+2025-06-03 10:32:27,834 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_04-09-2024_PROFIT_AND_LOSS__DISCOUNT.pptx to Presentations
+2025-06-03 10:32:27,849 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_06-09-2024_Partnership.pptx to Presentations
+2025-06-03 10:32:27,861 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_10-09-2024_Averages_1.pptx to Presentations
+2025-06-03 10:32:27,874 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_11-09-2024_HCF_and_LCM_(1).pptx to Presentations
+2025-06-03 10:32:27,884 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_14-08-2024_Time__Speed_and_Distance.pptx to Presentations
+2025-06-03 10:32:27,894 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_16-08-2024_TIME__SPEED_AND_DISTANCE_(2).pptx to Presentations
+2025-06-03 10:32:27,905 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_18-09-2024_Sentence_Correction_Type-1.pptx to Presentations
+2025-06-03 10:32:27,914 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_20-08-2024_PROBLEMS_ON_TRAINS.pptx to Presentations
+2025-06-03 10:32:27,923 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_21-08-2024_PROBLEMS_ON_BOATS_AND_STREAMS__ESCALATOR.pptx to Presentations
+2025-06-03 10:32:27,929 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_23-08-2024_PROBLEMS_ON_RACES.pptx to Presentations
+2025-06-03 10:32:27,936 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_24-09-2024_Sentence_Correction_Type-2.pptx to Presentations
+2025-06-03 10:32:27,941 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_25-09-2024_Sentence_Correction_Type-3.pptx to Presentations
+2025-06-03 10:32:27,946 - CHIKI - file_organizer - INFO - File organized: FALLSEM2024-25_BSTS202P_SS_CH2024250100051_Reference_Material_I_27-09-2024_Sentence_Correction_Type-4.pptx to Presentations
+2025-06-03 10:32:27,952 - CHIKI - file_organizer - INFO - File organized: fat cn.pdf to Documents
+2025-06-03 10:32:27,957 - CHIKI - file_organizer - INFO - File organized: fat spanissh.pdf to Documents
+2025-06-03 10:32:27,966 - CHIKI - file_organizer - INFO - File organized: FAT_RR_DEC24_CH2024250101166_Set.pdf to Documents
+2025-06-03 10:32:28,112 - CHIKI - file_organizer - INFO - File organized: FigmaSetup.exe to Executables
+2025-06-03 10:32:28,120 - CHIKI - file_organizer - INFO - File organized: file (1).pdf to Documents
+2025-06-03 10:32:28,125 - CHIKI - file_organizer - INFO - File organized: file.pdf to Documents
+2025-06-03 10:32:28,129 - CHIKI - file_organizer - INFO - File organized: Firefox Installer.exe to Executables
+2025-06-03 10:32:28,136 - CHIKI - file_organizer - INFO - File organized: FkNeo-v1.2.3-vit.zip to Archives
+2025-06-03 10:32:28,140 - CHIKI - file_organizer - INFO - File organized: flirty_chatbot_10000.json to Others
+2025-06-03 10:32:28,144 - CHIKI - file_organizer - INFO - File organized: flirty_chatbot_5000.json to Others
+2025-06-03 10:32:28,148 - CHIKI - file_organizer - INFO - File organized: flirty_chatbot_dataset.json to Others
+2025-06-03 10:32:28,154 - CHIKI - file_organizer - INFO - File organized: fr.pak to Others
+2025-06-03 10:32:28,158 - CHIKI - file_organizer - INFO - File organized: Friends dataset.csv to Spreadsheets
+2025-06-03 10:32:28,162 - CHIKI - file_organizer - INFO - File organized: friends-344732706-large.webp to Others
+2025-06-03 10:32:28,166 - CHIKI - file_organizer - INFO - File organized: frontend_password_validation_v1_challenge.tar.gz to Archives
+2025-06-03 10:32:28,169 - CHIKI - file_organizer - INFO - File organized: Full_SQL_PLSQL_Assignment_Answers.pdf to Documents
+2025-06-03 10:32:28,172 - CHIKI - file_organizer - INFO - File organized: funny dp 2.jpg to Images
+2025-06-03 10:32:28,175 - CHIKI - file_organizer - INFO - File organized: funny dp 3.jpg to Images
+2025-06-03 10:32:28,177 - CHIKI - file_organizer - INFO - File organized: funny dp 4.jpg to Images
+2025-06-03 10:32:28,181 - CHIKI - file_organizer - INFO - File organized: funny dp1.jpg to Images
+2025-06-03 10:32:28,187 - CHIKI - file_organizer - INFO - File organized: get-up-and-fight-indie-rock-178416.mp3 to Audio
+2025-06-03 10:32:28,190 - CHIKI - file_organizer - INFO - File organized: Ghibli Style Request.html to Code
+2025-06-03 10:32:28,257 - CHIKI - file_organizer - INFO - File organized: Git-2.46.0-64-bit.exe to Executables
+2025-06-03 10:32:28,462 - CHIKI - file_organizer - INFO - File organized: GitHubDesktopSetup-x64.exe to Executables
+2025-06-03 10:32:28,467 - CHIKI - file_organizer - INFO - File organized: give answer in detial for the pdf.pdf to Documents
+2025-06-03 10:32:28,472 - CHIKI - file_organizer - INFO - File organized: give answrs for this pdf in detail full detail exp.pdf to Documents
+2025-06-03 10:32:28,480 - CHIKI - file_organizer - INFO - File organized: GNF (1).pdf to Documents
+2025-06-03 10:32:28,490 - CHIKI - file_organizer - INFO - File organized: grammar .pdf to Documents
+2025-06-03 10:32:28,500 - CHIKI - file_organizer - INFO - File organized: grandson - Blood __ Water  [NCS Fanmade].mp3 to Audio
+2025-06-03 10:32:28,506 - CHIKI - file_organizer - INFO - File organized: GRANDSON - Blood_Water. ( Remix Best No Copyright )..mp3 to Audio
+2025-06-03 10:32:28,509 - CHIKI - file_organizer - INFO - File organized: hackathon .jpg to Images
+2025-06-03 10:32:28,512 - CHIKI - file_organizer - INFO - File organized: hackathon .pdf to Documents
+2025-06-03 10:32:28,516 - CHIKI - file_organizer - INFO - File organized: hackathon .pdf.pdf to Documents
+2025-06-03 10:32:28,518 - CHIKI - file_organizer - INFO - File organized: Here.docx to Documents
+2025-06-03 10:32:28,523 - CHIKI - file_organizer - INFO - File organized: HR Data.xlsx to Spreadsheets
+2025-06-03 10:32:28,526 - CHIKI - file_organizer - INFO - File organized: html2.html to Code
+2025-06-03 10:32:28,529 - CHIKI - file_organizer - INFO - File organized: i want everything in detail don't leave anyting pr.pdf to Documents
+2025-06-03 10:32:28,533 - CHIKI - file_organizer - INFO - File organized: i want for all the pdf.pdf to Documents
+2025-06-03 10:32:28,542 - CHIKI - file_organizer - INFO - File organized: I-Wanna-Be-Yours(PagalWorld).mp3 to Audio
+2025-06-03 10:32:28,545 - CHIKI - file_organizer - INFO - File organized: i344038v1n2_344038.png to Images
+2025-06-03 10:32:28,549 - CHIKI - file_organizer - INFO - File organized: i385317v3n1_385316.png to Images
+2025-06-03 10:32:28,554 - CHIKI - file_organizer - INFO - File organized: i385321v2n1_385318.png to Images
+2025-06-03 10:32:28,558 - CHIKI - file_organizer - INFO - File organized: i385327v3n1_385327.png to Images
+2025-06-03 10:32:28,563 - CHIKI - file_organizer - INFO - File organized: i408907v2n1_Pathway-408898.png to Images
+2025-06-03 10:32:28,714 - CHIKI - file_organizer - INFO - File organized: IMG-20250120-WA0037[1].jpg to Images
+2025-06-03 10:32:28,717 - CHIKI - file_organizer - INFO - File organized: imresizer-1719249161585.jpg to Images
+2025-06-03 10:32:28,730 - CHIKI - file_organizer - INFO - File organized: index (1).mp4 to Videos
+2025-06-03 10:32:28,735 - CHIKI - file_organizer - INFO - File organized: index (1).pdf to Documents
+2025-06-03 10:32:28,743 - CHIKI - file_organizer - INFO - File organized: index (2).mp4 to Videos
+2025-06-03 10:32:28,754 - CHIKI - file_organizer - INFO - File organized: index (3).mp4 to Videos
+2025-06-03 10:32:28,769 - CHIKI - file_organizer - INFO - File organized: index (4).mp4 to Videos
+2025-06-03 10:32:28,777 - CHIKI - file_organizer - INFO - File organized: index (5).mp4 to Videos
+2025-06-03 10:32:28,786 - CHIKI - file_organizer - INFO - File organized: index (6).mp4 to Videos
+2025-06-03 10:32:28,795 - CHIKI - file_organizer - INFO - File organized: index (7).mp4 to Videos
+2025-06-03 10:32:28,805 - CHIKI - file_organizer - INFO - File organized: index (8).mp4 to Videos
+2025-06-03 10:32:28,817 - CHIKI - file_organizer - INFO - File organized: index (9).mp4 to Videos
+2025-06-03 10:32:28,822 - CHIKI - file_organizer - INFO - File organized: index.html to Code
+2025-06-03 10:32:28,846 - CHIKI - file_organizer - INFO - File organized: index.mp4 to Videos
+2025-06-03 10:32:28,852 - CHIKI - file_organizer - INFO - File organized: index.pdf to Documents
+2025-06-03 10:32:28,859 - CHIKI - file_organizer - INFO - File organized: Indie Melancholic Electronic by Infraction [No Copyright Music] _ Disruption.mp3 to Audio
+2025-06-03 10:32:28,863 - CHIKI - file_organizer - INFO - File organized: innovation__os9bmmo3mjee_xlarge.jpg to Images
+2025-06-03 10:32:28,868 - CHIKI - file_organizer - INFO - File organized: INTERNSHIP COMPANIES LSIT.pdf to Documents
+2025-06-03 10:32:28,874 - CHIKI - file_organizer - INFO - File organized: Introduction to Operating Systems.pdf to Documents
+2025-06-03 10:32:28,951 - CHIKI - file_organizer - INFO - File organized: jet counseeling.pdf to Documents
+2025-06-03 10:32:28,960 - CHIKI - file_organizer - INFO - File organized: joint sql cigrate.pdf to Documents
+2025-06-03 10:32:28,977 - CHIKI - file_organizer - INFO - File organized: Ken Ashcorp - We re Shameless.mp3 to Audio
+2025-06-03 10:32:28,990 - CHIKI - file_organizer - INFO - File organized: la3 (1).pdf to Documents
+2025-06-03 10:32:29,002 - CHIKI - file_organizer - INFO - File organized: LA3 23BAI1384.docx to Documents
+2025-06-03 10:32:29,016 - CHIKI - file_organizer - INFO - File organized: la3.pdf to Documents
+2025-06-03 10:32:29,028 - CHIKI - file_organizer - INFO - File organized: LA3_23BAI1319.docx to Documents
+2025-06-03 10:32:29,042 - CHIKI - file_organizer - INFO - File organized: LA4.pdf to Documents
+2025-06-03 10:32:29,049 - CHIKI - file_organizer - INFO - File organized: lab 10.pdf to Documents
+2025-06-03 10:32:29,057 - CHIKI - file_organizer - INFO - File organized: LAB assessment_1319 (1).docx to Documents
+2025-06-03 10:32:29,064 - CHIKI - file_organizer - INFO - File organized: LAB assessment_1319.docx to Documents
+2025-06-03 10:32:29,076 - CHIKI - file_organizer - INFO - File organized: Lab record FINAL(BAI1384-ANSH).pdf to Documents
+2025-06-03 10:32:29,081 - CHIKI - file_organizer - INFO - File organized: LAB RECORD MODEL.docx.pdf to Documents
+2025-06-03 10:32:29,089 - CHIKI - file_organizer - INFO - File organized: LAB RECORD MODEL.docx.pdf.pdf to Documents
+2025-06-03 10:32:29,097 - CHIKI - file_organizer - INFO - File organized: LAB.docx to Documents
+2025-06-03 10:32:29,103 - CHIKI - file_organizer - INFO - File organized: lab2.pdf to Documents
+2025-06-03 10:32:29,108 - CHIKI - file_organizer - INFO - File organized: lab5.pdf to Documents
+2025-06-03 10:32:29,113 - CHIKI - file_organizer - INFO - File organized: lab6.pdf to Documents
+2025-06-03 10:32:29,119 - CHIKI - file_organizer - INFO - File organized: lab6.pdf.pdf to Documents
+2025-06-03 10:32:29,125 - CHIKI - file_organizer - INFO - File organized: lab7.pdf to Documents
+2025-06-03 10:32:29,133 - CHIKI - file_organizer - INFO - File organized: lab7.pdf.pdf to Documents
+2025-06-03 10:32:29,139 - CHIKI - file_organizer - INFO - File organized: lab8.pdf to Documents
+2025-06-03 10:32:29,145 - CHIKI - file_organizer - INFO - File organized: lab8.pdf.pdf to Documents
+2025-06-03 10:32:29,149 - CHIKI - file_organizer - INFO - File organized: labb10.docx to Documents
+2025-06-03 10:32:29,154 - CHIKI - file_organizer - INFO - File organized: labb10.pdf to Documents
+2025-06-03 10:32:29,159 - CHIKI - file_organizer - INFO - File organized: labb10.pdf.pdf to Documents
+2025-06-03 10:32:29,164 - CHIKI - file_organizer - INFO - File organized: LAB_ASSESSMENT_2_23BAI1319.docx to Documents
+2025-06-03 10:32:29,174 - CHIKI - file_organizer - INFO - File organized: life-goes-on-190740.mp3 to Audio
+2025-06-03 10:32:29,184 - CHIKI - file_organizer - INFO - File organized: life-goes-on-190885.mp3 to Audio
+2025-06-03 10:32:29,190 - CHIKI - file_organizer - INFO - File organized: litq-ar-report.pdf to Documents
+2025-06-03 10:32:29,195 - CHIKI - file_organizer - INFO - File organized: lowspeed snake.c to Code
+2025-06-03 10:32:29,200 - CHIKI - file_organizer - INFO - File organized: make a good project list which i cam make from eas.pdf to Documents
+2025-06-03 10:32:29,206 - CHIKI - file_organizer - INFO - File organized: man-stfu.mp3 to Audio
+2025-06-03 10:32:29,216 - CHIKI - file_organizer - INFO - File organized: Manav cn full.pdf to Documents
+2025-06-03 10:32:29,245 - CHIKI - file_organizer - INFO - File organized: Manav cn full.pdf.docx to Documents
+2025-06-03 10:32:29,251 - CHIKI - file_organizer - INFO - File organized: manav good photo.jpg to Images
+2025-06-03 10:32:29,256 - CHIKI - file_organizer - INFO - File organized: MANAV.jpg to Images
+2025-06-03 10:32:29,259 - CHIKI - file_organizer - INFO - File organized: Manav_AI_Resume.pdf to Documents
+2025-06-03 10:32:29,261 - CHIKI - file_organizer - INFO - File organized: Manav_resume.docx to Documents
+2025-06-03 10:32:29,269 - CHIKI - file_organizer - INFO - File organized: Manav_resume.pdf to Documents
+2025-06-03 10:32:29,273 - CHIKI - file_organizer - INFO - File organized: MANVERDHAN SHARMA os ass 6 sep.docx to Documents
+2025-06-03 10:32:29,278 - CHIKI - file_organizer - INFO - File organized: MANVERDHAN SHARMA_RESUME.pdf to Documents
+2025-06-03 10:32:29,283 - CHIKI - file_organizer - INFO - File organized: MANVERDHAN SHARMA_resu_final.pdf to Documents
+2025-06-03 10:32:29,287 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_23BAI1319_Photography_Club_Contribution_Report.dot to Others
+2025-06-03 10:32:29,290 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_23BAI1319_Photography_Club_Contribution_Report.pdf to Documents
+2025-06-03 10:32:29,294 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_AI_Resume (1).pdf to Documents
+2025-06-03 10:32:29,296 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_AI_Resume (2).pdf to Documents
+2025-06-03 10:32:29,298 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_AI_Resume (3).pdf to Documents
+2025-06-03 10:32:29,300 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_AI_Resume.pdf to Documents
+2025-06-03 10:32:29,303 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_Resume (1).pdf to Documents
+2025-06-03 10:32:29,307 - CHIKI - file_organizer - INFO - File organized: Manverdhan_Sharma_Resume.pdf to Documents
+2025-06-03 10:32:29,318 - CHIKI - file_organizer - INFO - File organized: maths fat pyq.pdf to Documents
+2025-06-03 10:32:29,324 - CHIKI - file_organizer - INFO - File organized: Meduza_-_Bad_Memories_Ft_James_Carter_Elley_Duh_FAST_BOY_CeeNaija.com_.mp3 to Audio
+2025-06-03 10:32:29,328 - CHIKI - file_organizer - INFO - File organized: Memory Management Questions.pdf to Documents
+2025-06-03 10:32:29,333 - CHIKI - file_organizer - INFO - File organized: mingw-get-setup.exe to Executables
+2025-06-03 10:32:29,338 - CHIKI - file_organizer - INFO - File organized: mod 1 sn.pdf to Documents
+2025-06-03 10:32:29,343 - CHIKI - file_organizer - INFO - File organized: mod 2 sn.pdf to Documents
+2025-06-03 10:32:29,350 - CHIKI - file_organizer - INFO - File organized: mod 6 sn.pdf to Documents
+2025-06-03 10:32:29,355 - CHIKI - file_organizer - INFO - File organized: mod 7 sn.pdf to Documents
+2025-06-03 10:32:29,367 - CHIKI - file_organizer - INFO - File organized: Module 1_Lecture Notes.pdf to Documents
+2025-06-03 10:32:29,378 - CHIKI - file_organizer - INFO - File organized: Module 2.pptx to Presentations
+2025-06-03 10:32:29,390 - CHIKI - file_organizer - INFO - File organized: Module 2_Lecture Notes.pdf to Documents
+2025-06-03 10:32:29,397 - CHIKI - file_organizer - INFO - File organized: Module 2_modified.ppt to Presentations
+2025-06-03 10:32:29,409 - CHIKI - file_organizer - INFO - File organized: Module 3.pptx to Presentations
+2025-06-03 10:32:29,417 - CHIKI - file_organizer - INFO - File organized: Module 3_Lecture Notes (1).pdf to Documents
+2025-06-03 10:32:29,426 - CHIKI - file_organizer - INFO - File organized: Module 3_Lecture Notes (2).pdf to Documents
+2025-06-03 10:32:29,433 - CHIKI - file_organizer - INFO - File organized: Module 3_Lecture Notes.pdf to Documents
+2025-06-03 10:32:29,444 - CHIKI - file_organizer - INFO - File organized: Module 4_Lecture Notes (1).pdf to Documents
+2025-06-03 10:32:29,456 - CHIKI - file_organizer - INFO - File organized: Module 4_Lecture Notes.pdf to Documents
+2025-06-03 10:32:29,490 - CHIKI - file_organizer - INFO - File organized: Module 5.pptx to Presentations
+2025-06-03 10:32:29,499 - CHIKI - file_organizer - INFO - File organized: Module 5_Lecture Notes.pdf to Documents
+2025-06-03 10:32:29,507 - CHIKI - file_organizer - INFO - File organized: Module 6 Planning.pptx to Presentations
+2025-06-03 10:32:29,516 - CHIKI - file_organizer - INFO - File organized: Module 6_Lecture Notes DMGT VIGNESH RAVI.pdf to Documents
+2025-06-03 10:32:29,527 - CHIKI - file_organizer - INFO - File organized: Module 7.pptx to Presentations
+2025-06-03 10:32:29,533 - CHIKI - file_organizer - INFO - File organized: Module 7_Lecture Notes VIGNESH RAVI .pdf to Documents
+2025-06-03 10:32:29,538 - CHIKI - file_organizer - INFO - File organized: Module-1.pptx to Presentations
+2025-06-03 10:32:29,541 - CHIKI - file_organizer - INFO - File organized: Module-5_fundamentals_of_graphs_tutorial_sheet - Copy.pdf to Documents
+2025-06-03 10:32:29,545 - CHIKI - file_organizer - INFO - File organized: Module-7_NoSQL[2].pdf to Documents
+2025-06-03 10:32:29,552 - CHIKI - file_organizer - INFO - File organized: Module1 (2).pptx to Presentations
+2025-06-03 10:32:29,559 - CHIKI - file_organizer - INFO - File organized: module1.pptx to Presentations
+2025-06-03 10:32:29,567 - CHIKI - file_organizer - INFO - File organized: module7 ppt.pptx to Presentations
+2025-06-03 10:32:29,575 - CHIKI - file_organizer - INFO - File organized: module7.pptx to Presentations
+2025-06-03 10:32:29,579 - CHIKI - file_organizer - INFO - File organized: Module_1 Networking Principles and Layered _Archit.pdf to Documents
+2025-06-03 10:32:29,584 - CHIKI - file_organizer - INFO - File organized: Module_2 Circuit and Packet Switching 7 hours _Swi.pdf to Documents
+2025-06-03 10:32:29,587 - CHIKI - file_organizer - INFO - File organized: Module_2_Algebra_Full (1).pdf to Documents
+2025-06-03 10:32:29,591 - CHIKI - file_organizer - INFO - File organized: Module_2_Algebra_Full.pdf to Documents
+2025-06-03 10:32:29,596 - CHIKI - file_organizer - INFO - File organized: Module_4.pdf to Documents
+2025-06-03 10:32:29,602 - CHIKI - file_organizer - INFO - File organized: module_4_handwritten_notes[1].pdf to Documents
+2025-06-03 10:32:31,048 - CHIKI - file_organizer - INFO - File organized: mongodb-compass-1.45.3-win32-x64.exe to Executables
+2025-06-03 10:32:35,772 - CHIKI - file_organizer - INFO - File organized: mongodb-windows-x86_64-8.0.4-signed (1).msi to Executables
+2025-06-03 10:32:41,884 - CHIKI - file_organizer - INFO - File organized: mongodb-windows-x86_64-8.0.4-signed.msi to Executables
+2025-06-03 10:32:41,888 - CHIKI - file_organizer - INFO - File organized: Mpmc.pdf to Documents
+2025-06-03 10:32:41,890 - CHIKI - file_organizer - INFO - File organized: Music - Shortcut (3).lnk to Others
+2025-06-03 10:32:41,893 - CHIKI - file_organizer - INFO - File organized: Music - Shortcut.lnk to Others
+2025-06-03 10:32:41,897 - CHIKI - file_organizer - INFO - File organized: natflix.png to Images
+2025-06-03 10:32:41,904 - CHIKI - file_organizer - INFO - File organized: netflix_titles.csv to Spreadsheets
+2025-06-03 10:32:41,909 - CHIKI - file_organizer - INFO - File organized: nipunlab2mpmc.pdf.pdf to Documents
+2025-06-03 10:32:41,914 - CHIKI - file_organizer - INFO - File organized: NIPUN_LAB6.pdf to Documents
+2025-06-03 10:32:41,919 - CHIKI - file_organizer - INFO - File organized: NIPUN_LAB6.pdf.pdf to Documents
+2025-06-03 10:32:41,952 - CHIKI - file_organizer - INFO - File organized: node-v22.11.0-x64.msi to Executables
+2025-06-03 10:32:41,981 - CHIKI - file_organizer - INFO - File organized: node-v22.14.0-x64.msi to Executables
+2025-06-03 10:32:41,988 - CHIKI - file_organizer - INFO - File organized: nonu_photo.jpg to Images
+2025-06-03 10:32:41,997 - CHIKI - file_organizer - INFO - File organized: Normandie_-_Blood_In_The_Water_CeeNaija.com_.mp3 to Audio
+2025-06-03 10:32:42,008 - CHIKI - file_organizer - INFO - File organized: not used.mp3 to Audio
+2025-06-03 10:32:42,014 - CHIKI - file_organizer - INFO - File organized: Notes on Logic and Reasoning (Module 4).pdf to Documents
+2025-06-03 10:32:42,110 - CHIKI - file_organizer - INFO - File organized: Notes.zip to Archives
+2025-06-03 10:32:42,129 - CHIKI - file_organizer - INFO - File organized: now this project is working fine now this is done.pdf to Documents
+2025-06-03 10:32:42,137 - CHIKI - file_organizer - INFO - File organized: Nîmes[1].pdf to Documents
+2025-06-03 10:32:42,142 - CHIKI - file_organizer - INFO - File organized: OIP.jpeg to Images
+2025-06-03 10:32:42,198 - CHIKI - file_organizer - INFO - File organized: Operating System Notes.pdf to Documents
+2025-06-03 10:32:42,607 - CHIKI - file_organizer - INFO - File organized: Oracle 11g Express edition Win64.zip to Archives
+2025-06-03 10:32:42,611 - CHIKI - file_organizer - INFO - File organized: organized_farm_project.zip to Archives
+2025-06-03 10:32:42,615 - CHIKI - file_organizer - INFO - File organized: os as 1.odt to Documents
+2025-06-03 10:32:42,624 - CHIKI - file_organizer - INFO - File organized: OS ASSIGN 24 OCT.pdf to Documents
+2025-06-03 10:32:42,631 - CHIKI - file_organizer - INFO - File organized: os assign philo (1).odt to Documents
+2025-06-03 10:32:42,635 - CHIKI - file_organizer - INFO - File organized: os assign philo.odt to Documents
+2025-06-03 10:32:42,639 - CHIKI - file_organizer - INFO - File organized: os assignment #5.docx to Documents
+2025-06-03 10:32:42,643 - CHIKI - file_organizer - INFO - File organized: OS assignment 23BAI1319 (1).docx to Documents
+2025-06-03 10:32:42,648 - CHIKI - file_organizer - INFO - File organized: OS assignment 23BAI1319 (2).docx to Documents
+2025-06-03 10:32:42,652 - CHIKI - file_organizer - INFO - File organized: OS assignment 23BAI1319.docx to Documents
+2025-06-03 10:32:42,671 - CHIKI - file_organizer - INFO - File organized: OS FAT.pdf to Documents
+2025-06-03 10:32:42,675 - CHIKI - file_organizer - INFO - File organized: os project code with link.pdf to Documents
+2025-06-03 10:32:42,679 - CHIKI - file_organizer - INFO - File organized: oss assign.odt to Documents
+2025-06-03 10:32:42,686 - CHIKI - file_organizer - INFO - File organized: OT9Ycy5yWFU.mp3 to Audio
+2025-06-03 10:32:42,877 - CHIKI - file_organizer - INFO - File organized: PacketTracer-7.3.0-win64-setup.exe to Executables
+2025-06-03 10:32:47,209 - CHIKI - file_organizer - INFO - File organized: Packet_Tracer822_64bit_setup_signed.exe to Executables
+2025-06-03 10:32:47,217 - CHIKI - file_organizer - INFO - File organized: panda 2.0 cheat notes.pdf to Documents
+2025-06-03 10:32:47,238 - CHIKI - file_organizer - INFO - File organized: pandas cheat notes.pdf to Documents
+2025-06-03 10:32:47,249 - CHIKI - file_organizer - INFO - File organized: Payment Status nptel.pdf to Documents
+2025-06-03 10:32:47,315 - CHIKI - file_organizer - INFO - File organized: pda.pdf to Documents
+2025-06-03 10:32:47,336 - CHIKI - file_organizer - INFO - File organized: PDA_DEFINITION WITH PROBLEM.pdf to Documents
+2025-06-03 10:32:47,353 - CHIKI - file_organizer - INFO - File organized: pdf web (1).pdf to Documents
+2025-06-03 10:32:47,381 - CHIKI - file_organizer - INFO - File organized: pdf web.docx to Documents
+2025-06-03 10:32:47,414 - CHIKI - file_organizer - INFO - File organized: pdf web.pdf to Documents
+2025-06-03 10:32:47,473 - CHIKI - file_organizer - INFO - File organized: PDFGallery_20250420_232022 (1).pdf to Documents
+2025-06-03 10:32:47,503 - CHIKI - file_organizer - INFO - File organized: PDFGallery_20250420_232022.pdf to Documents
+2025-06-03 10:32:47,540 - CHIKI - file_organizer - INFO - File organized: PDFGallery_20250508_191912.pdf to Documents
+2025-06-03 10:32:47,568 - CHIKI - file_organizer - INFO - File organized: PDFGallery_20250511_183334.pdf to Documents
+2025-06-03 10:32:48,319 - CHIKI - file_organizer - INFO - File organized: Perplexity Setup 1.1.3.exe to Executables
+2025-06-03 10:32:48,372 - CHIKI - file_organizer - INFO - File organized: Petersons Mutex Semaphore and Bakery.pdf to Documents
+2025-06-03 10:32:48,417 - CHIKI - file_organizer - INFO - File organized: photo1.jpg to Images
+2025-06-03 10:32:48,424 - CHIKI - file_organizer - INFO - File organized: PicNic.zip to Archives
+2025-06-03 10:32:48,604 - CHIKI - file_organizer - INFO - File organized: picnicquest 2.zip to Archives
+2025-06-03 10:32:49,481 - CHIKI - file_organizer - INFO - File organized: picnicquest-main.zip to Archives
+2025-06-03 10:32:50,028 - CHIKI - file_organizer - INFO - File organized: PicQ.zip to Archives
+2025-06-03 10:32:50,036 - CHIKI - file_organizer - INFO - File organized: Picture1.png to Images
+2025-06-03 10:32:50,048 - CHIKI - file_organizer - INFO - File organized: Picture2.png to Images
+2025-06-03 10:32:50,056 - CHIKI - file_organizer - INFO - File organized: pikachu sleeping.jpg to Images
+2025-06-03 10:32:52,784 - CHIKI - file_organizer - INFO - File organized: Postman-win64-Setup.exe to Executables
+2025-06-03 10:32:52,810 - CHIKI - file_organizer - INFO - File organized: Postres Famosos en Cataluña.docx to Documents
+2025-06-03 10:32:52,971 - CHIKI - file_organizer - INFO - File organized: Power BI Exercise Files.zip to Archives
+2025-06-03 10:32:53,042 - CHIKI - file_organizer - INFO - File organized: Presentation2.pptx to Presentations
+2025-06-03 10:32:53,069 - CHIKI - file_organizer - INFO - File organized: preview(1).jpg to Images
+2025-06-03 10:32:53,086 - CHIKI - file_organizer - INFO - File organized: preview.webp to Others
+2025-06-03 10:32:53,139 - CHIKI - file_organizer - INFO - File organized: product management.pdf to Documents
+2025-06-03 10:32:53,157 - CHIKI - file_organizer - INFO - File organized: Program Using Threads.docx to Documents
+2025-06-03 10:32:53,191 - CHIKI - file_organizer - INFO - File organized: Project Report.docx to Documents
+2025-06-03 10:32:53,279 - CHIKI - file_organizer - INFO - File organized: pumping lemma for cfg.pdf to Documents
+2025-06-03 10:32:53,400 - CHIKI - file_organizer - INFO - File organized: pw-free-online.exe to Executables
+2025-06-03 10:32:53,455 - CHIKI - file_organizer - INFO - File organized: python notes.pdf to Documents
+2025-06-03 10:32:53,482 - CHIKI - file_organizer - INFO - File organized: racer.zip to Archives
+2025-06-03 10:32:53,526 - CHIKI - file_organizer - INFO - File organized: rajayardhan result 10Th.pdf to Documents
+2025-06-03 10:32:53,538 - CHIKI - file_organizer - INFO - File organized: RB4g06KKSXKPApB9CAnptkKlIKRx7vvgUCK1HDkBzV1u705E.jpg to Images
+2025-06-03 10:32:53,545 - CHIKI - file_organizer - INFO - File organized: README.md to Others
+2025-06-03 10:32:53,552 - CHIKI - file_organizer - INFO - File organized: resume 1.jpg to Images
+2025-06-03 10:32:53,558 - CHIKI - file_organizer - INFO - File organized: resume Manverdhan Sharma.png to Images
+2025-06-03 10:32:53,645 - CHIKI - file_organizer - INFO - File organized: Resume_manav.pdf to Documents
+2025-06-03 10:32:53,650 - CHIKI - file_organizer - INFO - File organized: reviews.html to Code
+2025-06-03 10:32:53,676 - CHIKI - file_organizer - INFO - File organized: RFgYViJ9Z3o.mp3 to Audio
+2025-06-03 10:32:53,736 - CHIKI - file_organizer - INFO - File organized: roadmap ai,data sciene using python.pdf to Documents
+2025-06-03 10:32:53,766 - CHIKI - file_organizer - INFO - File organized: saamp.c to Code
+2025-06-03 10:32:53,801 - CHIKI - file_organizer - INFO - File organized: Sales_Hierarchy.csv to Spreadsheets
+2025-06-03 10:32:53,807 - CHIKI - file_organizer - INFO - File organized: sample Questions.pdf to Documents
+2025-06-03 10:32:53,815 - CHIKI - file_organizer - INFO - File organized: sanseb.pptx to Presentations
+2025-06-03 10:32:53,845 - CHIKI - file_organizer - INFO - File organized: satvik jindal_23BPS1123_Photography_Club_Contribution_Report.pdf to Documents
+2025-06-03 10:32:53,858 - CHIKI - file_organizer - INFO - File organized: SATVK.jpg to Images
+2025-06-03 10:32:53,952 - CHIKI - file_organizer - INFO - File organized: SaveVid.Net_AQPSfkyr1sLf06DF2tHCVCWPeQfEipo-_PujYcM-yK0ts8MA3GuSq5beV9SnaoES2w2DeLb7soN0kVvxKFISzg4Sdm4V8NB3XpZhMNo.mp4 to Videos
+2025-06-03 10:32:53,974 - CHIKI - file_organizer - INFO - File organized: Scan 26 Nov 24 13·16·32.pdf to Documents
+2025-06-03 10:32:54,029 - CHIKI - file_organizer - INFO - File organized: scene.splinecode to Others
+2025-06-03 10:32:54,041 - CHIKI - file_organizer - INFO - File organized: Scheduling Policies.docx to Documents
+2025-06-03 10:32:54,045 - CHIKI - file_organizer - INFO - File organized: Screenshot 2024-08-11 225430.png to Images
+2025-06-03 10:32:54,052 - CHIKI - file_organizer - INFO - File organized: Screenshot 2025-02-08 094812.png to Images
+2025-06-03 10:32:54,059 - CHIKI - file_organizer - INFO - File organized: Screenshot 2025-02-08 095128.png to Images
+2025-06-03 10:32:54,063 - CHIKI - file_organizer - INFO - File organized: Screenshot_9-1-2025_19519_www.fotor.com.jpeg to Images
+2025-06-03 10:32:54,069 - CHIKI - file_organizer - INFO - File organized: SDN_Recent_Trends_Presentation.pptx to Presentations
+2025-06-03 10:32:54,073 - CHIKI - file_organizer - INFO - File organized: SDN_Recent_Trends_Presentation_Updated.pptx to Presentations
+2025-06-03 10:32:54,076 - CHIKI - file_organizer - INFO - File organized: sentiment_analysis_20250527_134323.json to Others
+2025-06-03 10:32:54,079 - CHIKI - file_organizer - INFO - File organized: sentiment_analysis_20250527_134336.csv to Spreadsheets
+2025-06-03 10:32:54,086 - CHIKI - file_organizer - INFO - File organized: setupregistax6.exe to Executables
+2025-06-03 10:32:54,091 - CHIKI - file_organizer - INFO - File organized: Shameless - Camila Cabello [edit audio].mp3 to Audio
+2025-06-03 10:32:54,133 - CHIKI - file_organizer - INFO - File organized: Shangri-La Frontier _ Official Trailer _ Amazon Prime.mp4 to Videos
+2025-06-03 10:32:54,137 - CHIKI - file_organizer - INFO - File organized: Shark Tank India - Original1.xlsx to Spreadsheets
+2025-06-03 10:32:54,142 - CHIKI - file_organizer - INFO - File organized: ShortcutTracker-Session1-AnalyticswithExcel.pdf to Documents
+2025-06-03 10:32:54,146 - CHIKI - file_organizer - INFO - File organized: signature.jpg to Images
+2025-06-03 10:32:54,151 - CHIKI - file_organizer - INFO - File organized: Simulation of Linux Commands using System Calls .pdf to Documents
+2025-06-03 10:32:54,163 - CHIKI - file_organizer - INFO - File organized: Software-Defined-Networking-SDN (1).pptx to Presentations
+2025-06-03 10:32:54,175 - CHIKI - file_organizer - INFO - File organized: Software-Defined-Networking-SDN.pptx to Presentations
+2025-06-03 10:32:54,219 - CHIKI - file_organizer - INFO - File organized: Software-Defined-Networking-SDN_(1)[1].mp4 to Videos
+2025-06-03 10:32:54,225 - CHIKI - file_organizer - INFO - File organized: Solve by searching.pdf to Documents
+2025-06-03 10:32:54,237 - CHIKI - file_organizer - INFO - File organized: spacedesk_driver_Win_10_64_v2147.msi to Executables
+2025-06-03 10:32:54,243 - CHIKI - file_organizer - INFO - File organized: spanish assign (1).pdf to Documents
+2025-06-03 10:32:54,248 - CHIKI - file_organizer - INFO - File organized: spanish assign.pdf to Documents
+2025-06-03 10:32:54,255 - CHIKI - file_organizer - INFO - File organized: Spanish Assignment  (1).pdf to Documents
+2025-06-03 10:32:54,267 - CHIKI - file_organizer - INFO - File organized: Spanish Assignment .pdf to Documents
+2025-06-03 10:32:54,275 - CHIKI - file_organizer - INFO - File organized: Spanish Assignment Fall 2024_2025 (1).pdf to Documents
+2025-06-03 10:32:54,280 - CHIKI - file_organizer - INFO - File organized: Spanish Assignment Fall 2024_2025.pdf to Documents
+2025-06-03 10:32:54,299 - CHIKI - file_organizer - INFO - File organized: Spanish FAT Material For Students 2024-2025.doc to Documents
+2025-06-03 10:32:54,316 - CHIKI - file_organizer - INFO - File organized: Spanish_FAT_Material_For_Students_2024-2025[1].mht to Others
+2025-06-03 10:32:54,323 - CHIKI - file_organizer - INFO - File organized: SQL GAME.pdf to Documents
+2025-06-03 10:32:54,330 - CHIKI - file_organizer - INFO - File organized: SQL Interview Questions.pdf to Documents
+2025-06-03 10:32:54,336 - CHIKI - file_organizer - INFO - File organized: SQL Interview Topics_ Comprehensive Guide.pdf to Documents
+2025-06-03 10:32:54,343 - CHIKI - file_organizer - INFO - File organized: sql oracle queries.pdf to Documents
+2025-06-03 10:32:54,350 - CHIKI - file_organizer - INFO - File organized: SQL QUESTIONS.pdf to Documents
+2025-06-03 10:32:54,353 - CHIKI - file_organizer - INFO - File organized: sqlquer (1).txt to Documents
+2025-06-03 10:32:54,357 - CHIKI - file_organizer - INFO - File organized: sqlquer.txt to Documents
+2025-06-03 10:32:54,360 - CHIKI - file_organizer - INFO - File organized: SQL_PL_SQL_Assignment_Questions.pdf to Documents
+2025-06-03 10:32:54,363 - CHIKI - file_organizer - INFO - File organized: SQL_PL_SQL_Assignment_Reference.pdf to Documents
+2025-06-03 10:32:54,368 - CHIKI - file_organizer - INFO - File organized: SQL_PL_SQL_Summary_Notes.pdf to Documents
+2025-06-03 10:32:54,374 - CHIKI - file_organizer - INFO - File organized: SteamSetup.exe to Executables
+2025-06-03 10:32:54,377 - CHIKI - file_organizer - INFO - File organized: summarise and provide vs table for componet of com.pdf to Documents
+2025-06-03 10:32:54,384 - CHIKI - file_organizer - INFO - File organized: summarise this and also add vs table if there try.pdf to Documents
+2025-06-03 10:32:54,389 - CHIKI - file_organizer - INFO - File organized: summarise this in a detailed manner try to make sa.pdf to Documents
+2025-06-03 10:32:54,393 - CHIKI - file_organizer - INFO - File organized: summarise this pdf too in a good manner dertailed.pdf to Documents
+2025-06-03 10:32:54,398 - CHIKI - file_organizer - INFO - File organized: Superscalar-Techniques-in-the-Case-Study[1].pptx to Presentations
+2025-06-03 10:32:54,401 - CHIKI - file_organizer - INFO - File organized: Superscalar_Techniques_Extended_Presentation.pptx to Presentations
+2025-06-03 10:32:54,405 - CHIKI - file_organizer - INFO - File organized: Superscalar_Techniques_Presentation.pptx to Presentations
+2025-06-03 10:32:54,411 - CHIKI - file_organizer - INFO - File organized: Switched.pdf to Documents
+2025-06-03 10:32:54,416 - CHIKI - file_organizer - INFO - File organized: System Calls and Process States.docx to Documents
+2025-06-03 10:32:55,309 - CHIKI - file_organizer - INFO - File organized: TableauDesktop-64bit-2025-1-1.exe to Executables
+2025-06-03 10:32:55,996 - CHIKI - file_organizer - INFO - File organized: TableauPublicDesktop-64bit-2025-1-0.exe to Executables
+2025-06-03 10:32:55,998 - CHIKI - file_organizer - INFO - File organized: test_archive.zip to Archives
+2025-06-03 10:32:56,001 - CHIKI - file_organizer - INFO - File organized: test_document.txt to Documents
+2025-06-03 10:32:56,003 - CHIKI - file_organizer - INFO - File organized: test_image.jpg to Images
+2025-06-03 10:32:56,005 - CHIKI - file_organizer - INFO - File organized: test_video.mp4 to Videos
+2025-06-03 10:32:56,010 - CHIKI - file_organizer - INFO - File organized: TeUJiXCqxMODaa1lrrKTgzwqCeDpYvNa1C8nHcCv.pdf to Documents
+2025-06-03 10:32:56,015 - CHIKI - file_organizer - INFO - File organized: the-alchemist-paulo-coelho.pdf to Documents
+2025-06-03 10:32:56,020 - CHIKI - file_organizer - INFO - File organized: there are 2 more pdf give for them too.pdf to Documents
+2025-06-03 10:32:56,030 - CHIKI - file_organizer - INFO - File organized: TOC FAT.pdf to Documents
+2025-06-03 10:32:56,090 - CHIKI - file_organizer - INFO - File organized: TOC HAND WRITTEN NOTES BY A SENIOR .pdf to Documents
+2025-06-03 10:32:56,094 - CHIKI - file_organizer - INFO - File organized: tradenex-20241114T150914Z-001.zip to Archives
+2025-06-03 10:32:56,099 - CHIKI - file_organizer - INFO - File organized: Tradenex-V2-20241201T185729Z-001.zip to Archives
+2025-06-03 10:32:56,104 - CHIKI - file_organizer - INFO - File organized: Tutorial Sheet 4-D1-Solutions.pdf to Documents
+2025-06-03 10:33:09,641 - CHIKI - file_organizer - INFO - File organized: Udta.Punjab.2016.1080p.Punjabi.BluRay.5.1.ESub.x264-HDHub4u.T.mkv to Videos
+2025-06-03 10:33:09,644 - CHIKI - file_organizer - INFO - File organized: Understanding Genetic Algorithms with a Detailed S.pdf to Documents
+2025-06-03 10:33:09,651 - CHIKI - file_organizer - INFO - File organized: Untitled Project.jpg to Images
+2025-06-03 10:33:09,665 - CHIKI - file_organizer - INFO - File organized: urban-fight-this-is-action-indie-rock-180736.mp3 to Audio
+2025-06-03 10:33:09,670 - CHIKI - file_organizer - INFO - File organized: var q6.docx to Documents
+2025-06-03 10:33:09,681 - CHIKI - file_organizer - INFO - File organized: vgsales.csv to Spreadsheets
+2025-06-03 10:33:09,689 - CHIKI - file_organizer - INFO - File organized: vikas_da3.pdf to Documents
+2025-06-03 10:33:09,844 - CHIKI - file_organizer - INFO - File organized: VirtualBox-7.0.20-163906-Win (1).exe to Executables
+2025-06-03 10:33:10,784 - CHIKI - file_organizer - INFO - File organized: VirtualBox-7.0.20-163906-Win.exe to Executables
+2025-06-03 10:33:10,848 - CHIKI - file_organizer - INFO - File organized: vitreel.mov to Videos
+2025-06-03 10:33:10,907 - CHIKI - file_organizer - INFO - File organized: Wave_to_Earth_-_Bad_CeeNaija.com_.mp3 to Audio
+2025-06-03 10:33:10,924 - CHIKI - file_organizer - INFO - File organized: web lab 10.pdf to Documents
+2025-06-03 10:33:10,945 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2024-11-15 at 10.56.14_f7b93636.jpg to Images
+2025-06-03 10:33:11,116 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2024-11-27 at 13.15.11_ed258502.jpg to Images
+2025-06-03 10:33:11,134 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-01-09 at 19.43.17_16c2e8ee.jpg to Images
+2025-06-03 10:33:11,182 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-01-29 at 11.29.56_44217848.jpg to Images
+2025-06-03 10:33:11,198 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-04-01 at 01.07.15_960e0747.jpg to Images
+2025-06-03 10:33:11,216 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-04-13 at 20.52.43_4cf7b701.jpg to Images
+2025-06-03 10:33:11,322 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-02 at 23.38.44_79662539.jpg to Images
+2025-06-03 10:33:11,420 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-05 at 02.01.20_006fdd85.jpg to Images
+2025-06-03 10:33:11,547 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-06 at 18.19.02_1f94baed.jpg to Images
+2025-06-03 10:33:11,565 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-06 at 18.19.19_87e89cf6.jpg to Images
+2025-06-03 10:33:11,584 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-06 at 18.19.32_b806951a.jpg to Images
+2025-06-03 10:33:11,598 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-06 at 18.19.54_a4fce7ab.jpg to Images
+2025-06-03 10:33:11,687 - CHIKI - file_organizer - INFO - File organized: WhatsApp Image 2025-05-20 at 09.23.29_5818b8f4.jpg to Images
+2025-06-03 10:33:11,707 - CHIKI - file_organizer - INFO - File organized: WinDirStat-x64.msi to Executables
+2025-06-03 10:33:11,761 - CHIKI - file_organizer - INFO - File organized: working good can you explain me all the working ,l.pdf to Documents
+2025-06-03 10:33:11,799 - CHIKI - file_organizer - INFO - File organized: workout-app.zip to Archives
+2025-06-03 10:33:11,840 - CHIKI - file_organizer - INFO - File organized: WP EXP 10 10.pdf to Documents
+2025-06-03 10:33:11,934 - CHIKI - file_organizer - INFO - File organized: WP EXP 10.pdf to Documents
+2025-06-03 10:33:11,957 - CHIKI - file_organizer - INFO - File organized: xyyyzzzz.mp4 to Videos
+2025-06-03 10:33:11,974 - CHIKI - file_organizer - INFO - File organized: xyzzz.png to Images
+2025-06-03 10:33:11,985 - CHIKI - file_organizer - INFO - File organized: Yogeshwar Reddy Desireddi 23BEL1026.pdf to Documents
+2025-06-03 10:33:12,133 - CHIKI - file_organizer - INFO - File organized: YOGESWAR_REDDY_DESIREDDI_RESUME final draft3.pdf to Documents
+2025-06-03 10:33:12,294 - CHIKI - file_organizer - INFO - File organized: you-will-feel-better-after-watching-this-1080-ytshorts.savetube.me.mp4 to Videos
+2025-06-03 11:10:55,278 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:10:55,280 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:11:27,193 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:11:27,195 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:11:44,635 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:11:44,640 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:12:41,134 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:12:41,135 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:14:41,816 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:14:41,817 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:15:26,825 - CHIKI - file_organizer - ERROR - Error organizing file C:\Users\Manverdhan Sharma\Downloads\CAO DA 1: [WinError 5] Access is denied: 'C:\\Users\\Manverdhan Sharma\\Downloads\\CAO DA 1'
+2025-06-03 11:29:44,405 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 11:29:44,407 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 11:29:54,434 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 11:29:54,435 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 11:33:06,643 - CHIKI - task_manager - INFO - Task added: checking
+2025-06-03 12:14:55,259 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 12:14:55,260 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 12:15:06,354 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 12:15:06,355 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 12:15:17,002 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 12:15:17,005 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 12:17:14,798 - CHIKI - task_manager - INFO - Task added: aletr check
+2025-06-03 12:17:17,011 - CHIKI - task_manager - INFO - Notification sent for task: aletr check
+2025-06-03 12:17:36,488 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 12:17:36,489 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 12:17:36,491 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:18:06,361 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:18:18,817 - CHIKI - task_manager - INFO - Task added: just for fun
+2025-06-03 12:18:23,922 - CHIKI - task_manager - INFO - Notification sent for task: just for fun
+2025-06-03 12:18:36,498 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:19:06,366 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:19:32,868 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:19:36,502 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:20:06,463 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:20:32,903 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:20:36,508 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:21:06,525 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:21:32,928 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:21:36,617 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:22:06,567 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:22:32,940 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:22:36,681 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:23:06,578 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:23:32,944 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:23:36,702 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 12:46:20,352 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 12:46:20,354 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:05:18,258 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:05:18,259 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:06:05,965 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:06:05,966 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:08:16,620 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:08:16,621 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:09:18,260 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:09:18,261 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:09:40,663 - CHIKI - file_organizer - ERROR - Error organizing file C:\Users\Manverdhan Sharma\Downloads\CAO DA 1: [WinError 5] Access is denied: 'C:\\Users\\Manverdhan Sharma\\Downloads\\CAO DA 1'
+2025-06-03 13:09:40,668 - CHIKI - file_organizer - INFO - File organized: chiki_icon.jpg to Images
+2025-06-03 13:09:40,673 - CHIKI - file_organizer - INFO - File organized: chiki_icon1.jpg to Images
+2025-06-03 13:13:55,382 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:13:55,383 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:25:38,660 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:25:38,663 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:27:54,022 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:27:54,023 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:28:43,986 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:28:43,987 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:28:43,989 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:28:47,832 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:28:47,833 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:28:47,834 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:29:24,217 - CHIKI - task_manager - INFO - Task 1 updated
+2025-06-03 13:29:43,992 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:29:47,837 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:30:43,996 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:30:47,841 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:31:44,000 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:31:47,844 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:32:44,004 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:32:47,848 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:33:44,010 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:33:47,852 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:39:00,526 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:39:00,528 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:39:22,124 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:39:22,125 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:39:22,126 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:39:32,680 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:39:32,682 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:39:32,683 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:40:22,129 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:40:32,685 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:41:22,132 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:41:32,687 - CHIKI - task_manager - ERROR - Error checking notifications: cannot access local variable 'time_until' where it is not associated with a value
+2025-06-03 13:42:19,946 - CHIKI - task_manager - INFO - Task added: sjlcbhsebavcvsvvrhrhg
+2025-06-03 13:42:22,136 - CHIKI - task_manager - INFO - Notification sent for task: sjlcbhsebavcvsvvrhrhg
+2025-06-03 13:42:29,628 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:42:32,691 - CHIKI - task_manager - INFO - Notification sent for task: sjlcbhsebavcvsvvrhrhg
+2025-06-03 13:42:35,371 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:43:29,632 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:43:35,375 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:44:00,825 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:44:02,031 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:45:00,831 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:45:02,034 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:58:52,089 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:58:53,014 - CHIKI - task_manager - ERROR - Error checking notifications: name 'play_alert' is not defined
+2025-06-03 13:59:05,240 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 13:59:05,242 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 13:59:30,459 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:59:30,460 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:59:30,722 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:59:36,385 - CHIKI - task_manager - WARNING - Overdue notification sent for task: aletr check
+2025-06-03 13:59:43,636 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 13:59:43,637 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 13:59:43,721 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 13:59:45,501 - CHIKI - task_manager - WARNING - Overdue notification sent for task: aletr check
+2025-06-03 14:00:37,749 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 14:00:39,564 - CHIKI - task_manager - WARNING - Overdue notification sent for task: aletr check
+2025-06-03 14:00:46,987 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 14:01:40,993 - CHIKI - task_manager - WARNING - Overdue notification sent for task: just for fun
+2025-06-03 14:13:16,093 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 14:13:16,096 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 14:13:29,727 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 14:13:29,728 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 14:13:29,975 - CHIKI - task_manager - WARNING - Overdue notification sent for task: sjlcbhsebavcvsvvrhrhg
+2025-06-03 14:13:32,975 - CHIKI - task_manager - WARNING - Overdue notification sent for task: checking
+2025-06-03 14:15:32,744 - CHIKI - task_manager - INFO - Task added: dsgrhrtdhh
+2025-06-03 14:16:40,312 - CHIKI - task_manager - WARNING - Overdue notification sent for task: dsgrhrtdhh
+2025-06-03 14:22:05,806 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 14:22:05,807 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 14:22:11,846 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 14:22:11,849 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 14:23:42,029 - CHIKI - task_manager - INFO - Task 2 deleted
+2025-06-03 14:24:50,403 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 14:24:50,404 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 14:25:03,326 - CHIKI - task_manager - INFO - Task 4 deleted
+2025-06-03 14:25:10,355 - CHIKI - task_manager - INFO - Task 5 deleted
+2025-06-03 14:25:18,286 - CHIKI - task_manager - INFO - Task 1 deleted
+2025-06-03 14:25:21,582 - CHIKI - task_manager - INFO - Task 3 deleted
+2025-06-03 14:26:10,175 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 14:26:10,176 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 15:09:08,877 - CHIKI - task_manager - INFO - Task added: fun
+2025-06-03 15:09:27,026 - CHIKI - task_manager - INFO - Notification sent for task: fun
+2025-06-03 15:09:27,028 - CHIKI - task_manager - INFO - Notification sent for task: fun
+2025-06-03 15:09:27,074 - CHIKI - task_manager - INFO - Notification sent for task: fun
+2025-06-03 15:10:18,495 - CHIKI - task_manager - INFO - Task database initialized successfully
+2025-06-03 15:10:18,496 - CHIKI - task_manager - INFO - Notification system started
+2025-06-03 15:11:55,836 - CHIKI - task_manager - INFO - Task 6 deleted
+2025-06-03 15:12:31,436 - CHIKI - task_manager - INFO - Task added: rsgrh
+2025-06-03 15:12:32,548 - CHIKI - task_manager - INFO - Notification sent for task: rsgrh
+2025-06-03 15:12:34,671 - CHIKI - task_manager - INFO - Notification sent for task: rsgrh
+2025-06-03 15:12:36,400 - CHIKI - task_manager - INFO - Notification sent for task: rsgrh
+2025-06-03 16:51:24,424 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 16:51:24,426 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
+2025-06-03 16:53:52,796 - CHIKI - main - INFO - CHIKI AI Assistant logging initialized
+2025-06-03 16:53:52,798 - CHIKI - main - INFO - Starting CHIKI AI Assistant...
